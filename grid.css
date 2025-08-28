@@ -1,0 +1,23 @@
+.wrap-3{
+    display: grid;
+    grid-template-areas: "hero footer" "shell footer";
+
+}
+
+.shell{
+grid-area: shell;
+border: 1px solid;
+background-color: aqua;
+
+}
+.hero{
+grid-area: hero;
+border: 1px solid;
+background-color: blueviolet;
+}
+.footer{
+    border: 1px solid;
+    grid-area: footer;
+    background-color: cadetblue;
+
+}
